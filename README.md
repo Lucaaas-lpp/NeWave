@@ -16,7 +16,7 @@ Projet réalisé **sans framework**, pour apprendre les fondamentaux du web :
 * **JavaScript (Vanilla)** : Gestion du lecteur audio, interactions et navigation.
 * **Librairies** : Utilisation de `vanilla-tilt.js` pour les effets de parallaxe sur les images.
 
-## Fonctionnalités (à l'époque)
+## Fonctionnalités
 
 * **Lecteur Audio Intégré** : Possibilité d'écouter des extraits (ex: *Garçon*, *Maillé*) directement sur la page.
 * **Design Immersif** : Utilisation de polices spécifiques et d'une charte graphique "Dark Mode".
