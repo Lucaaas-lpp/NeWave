@@ -1,0 +1,673 @@
+ *{
+	margin: 0;
+	padding: 0;
+	text-decoration: none;
+	list-style: none;
+}
+
+body::-webkit-scrollbar {
+  width: 12px; 
+}
+
+body::-webkit-scrollbar-track {
+  background: rgba(14,14,14,255); 
+}
+
+body::-webkit-scrollbar-thumb {
+  background-color: ghostwhite; 
+  border-radius: 10px; 
+  border: 3px solid #101823; 
+}
+
+
+body {
+	overflow-x: hidden;
+	background-color: white;
+}
+
+.image1{
+	float:right;
+	margin-top: 20px;
+	margin-right: 100px;
+}
+
+.title{
+	font-size: 8em;
+	text-align: center ;
+	color: black;
+	margin-left: 20px;
+	padding-top: 100px;
+	font-family: scratchy_regularregular;
+}
+
+
+
+.CDMP{
+position: relative;
+font-family: scratchy_regularregular;
+font-size: 4em;
+left: 350px;
+top: 65px;
+}
+
+.CDMP2{
+left: 90px;
+color: rgb #154c79;
+position: relative;
+font-family: strawfordregular;
+font-size: 2em;
+top: 90px;
+}
+
+.underline1{
+	width: 40%;
+	padding-left: 150px;
+	padding-top: 150px;
+}
+
+.cover2{
+	width: 35%;
+	padding-top: 150px;
+	padding-left: 90px;
+}
+
+.Affamé-Saison_2{
+position: absolute;
+left: 1250px;
+padding-top: 1000px;
+color: rgb #154c79;
+font-family: scratchy_regularregular;
+font-size: 4em;
+top: 90px;
+}
+
+.Affamé-Saison_22{
+	bottom: 500px;
+	position: relative;
+	left: 850px;
+	color: rgb #154c79;
+	position: relative;
+	font-family: strawfordregular;
+	font-size: 2em;
+}
+
+.underline2{
+	position: absolute;
+	width: 40%;
+	padding-left: 950px;
+	top: 1500px;
+}
+
+.cover3{
+	float:right;
+	margin-top: 20px;
+	margin-right: 100px;
+}
+
+.Chrysalis{
+	position: relative;
+	font-family: scratchy_regularregular;
+	font-size: 4em;
+	left: 500px;
+	top: 65px;
+}
+
+.Chrysalis_2{
+left: 90px;
+color: rgb #154c79;
+position: relative;
+font-family: strawfordregular;
+font-size: 2em;
+top: 125px;	
+}
+
+a{
+	color: black;
+}
+
+a:hover{
+color: red;
+}
+
+.underline3{
+	width: 40%;
+	padding-left: 150px;
+	padding-top: 200px;
+}
+
+.cover4{
+	width: 25%;
+	padding-top: 150px;
+	padding-left: 90px;
+}
+
+.Z_et_20s{
+	position: relative;
+	font-family: scratchy_regularregular;
+	font-size: 4em;
+	left: 850px;
+	bottom: 480px;	
+}
+
+.cover5{
+	width: 25%;
+	position: relative;
+	float:right;
+	bottom: 565px;
+	margin-right: 100px;
+
+}
+
+
+
+.container{
+	z-index: -1000;
+	height: 400px;
+	width: 100vw;
+	background: linear-gradient(white,lightskyblue);
+}
+
+.container2{
+	padding-top: 100px;
+	z-index: -1000;
+	background-color: lightskyblue;
+	height: auto;
+	width: 100vw;
+}
+
+.Z_et_20s_2{
+position: relative;
+left: 610px;
+bottom: 450px;
+font-family: strawfordregular;
+font-size: 1.8em;
+
+}
+
+
+.bottom{
+	z-index: -10;
+	position: relative;
+	width: 25%;
+	bottom: 200px;
+	padding-left: 725px;
+}
+
+.title2{
+	z-index: 2;
+	font-size: 8em;
+	text-align: center ;
+	color: black;
+	bottom: 1000px;
+	font-family: scratchy_regularregular;
+}
+
+.ZamBg{
+	z-index: 2;
+	position: relative;
+	width: 20%;
+	border-radius: 50%;
+	left: 100px;
+	bottom: 200px;
+}
+
+.bio{
+	opacity: 0;
+	z-index: 1;
+	position: relative;
+	font-family: strawfordregular;
+	color: white;
+	font-size: 1.8em;
+	bottom: 400px;
+	left: 400px;
+	transition: 0.5s ease-in-out;
+}
+
+.biodiv:hover .bio{
+	opacity: 1;
+	bottom: 450px;
+	left: 520px;
+	transition: 0.5 ease-in-out;
+}
+
+.title3{
+	position: relative;
+	z-index: 2;
+	font-size: 8em;
+	text-align: center ;
+	color: black;
+	bottom: 200px;
+	font-family: scratchy_regularregular;
+}
+
+.labellogo{
+	position: relative;
+	z-index: 2;
+	opacity: 1;
+	width: 15%;
+	border-radius: 50%;
+	left: 1480px;
+	bottom: 150px;
+}
+
+.labelbio{
+	opacity: 0;
+	z-index: 1;
+	position: relative;
+	font-family: strawfordregular;
+	color: white;
+	left: 1000px;
+	bottom: 300px;
+	font-size: 1.8em;
+	transition: 0.3s ease-in-out;
+}
+
+.labeldiv:hover .labelbio{
+	opacity: 1;
+	left: 200px;
+	bottom: 350px;
+	transition: 0.5s ease-in-out;
+}
+
+.title4{
+	position: relative;
+	z-index: 2;
+	font-size: 5em;
+	text-align: center ;
+	color: black;
+	bottom: 200px;
+	font-family: scratchy_regularregular;
+}
+
+.video{
+	position: relative;
+	left: 700px;
+	bottom: 100px;
+}
+
+
+
+
+
+
+
+
+
+
+footer {
+	position: absolute;
+	width: 100%;
+	background-color: rgba(15,15,15,255);
+	color: whitesmoke;
+	top: 6000px;
+}
+
+.foot{
+	width: 100%;
+	max-height: 700px;
+}
+
+.footitle {
+	text-align: center;
+	font-size: 4em;
+	font-family: siegraregular;
+}
+
+footer .New {
+	position: relative;
+	left: 25px;
+	bottom: 15px;
+}
+
+footer .Wave {
+	position: relative;
+	color: skyblue;
+	right: 25px;
+	top: 15px;
+}
+
+.hand {
+	width: 200px;
+	display: block;
+	margin-right: auto;
+	margin-left: auto;
+}
+
+.txt1 {
+	text-align: center;
+	position: relative;
+	font-family: scratchy_regularregular;
+	font-size: 3em;
+}
+
+.txt2 {
+	text-align: center;
+	position: relative;
+	left: 60px;
+	font-family: strawfordregular;
+	font-size: 1.2em;
+}
+
+.copy {
+	border-top: 1px solid;
+	margin-right: 30px;
+	margin-left: 30px;
+	padding-top: 10px;
+	padding-left: 20px;
+	padding-bottom: 15px;
+}
+
+.content {
+	position: relative;
+	bottom: 60px;
+}
+
+.content_under {
+	position: relative;
+	bottom: 120px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.navbar, button {
+	font-family: 'strawfordregular';
+}
+
+
+.navbar {
+	z-index: 1000;
+	position: fixed;
+	padding: 25px;
+	margin-right: 0;
+	margin-left: 0;	
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	width: 100vw;
+	box-sizing: border-box;
+	background-color: rgba(15,15,15,255);
+}
+
+.hidden {
+	top: -80px;
+	transition: all ease 0.5s;
+  	transition-delay: 0.2s;
+
+}
+
+.navbar a {
+	font-size: 1.1em;
+	color: rgba(253,253,253,255);
+}
+
+.navbar .logo {
+	font-size: 2em;
+	font-family: 'siegraregular';
+	cursor: pointer;
+
+}
+
+.new {
+	position: relative;
+	left: 13px;
+	bottom: 7px;
+}
+
+.wave {
+	color: skyblue;
+	position: relative;
+	right: 13px;
+	top: 7px;
+}
+
+.navbar .logo:hover {
+	text-shadow: 5px 5px #558ABB;
+	transition: all 0.3s ease 0s;
+}
+
+.navbar .nav-links ul {
+	display: flex;
+	align-items: center;
+}
+
+.navbar .nav-links ul li {
+	text-shadow: 1px 1px 2px gray; 
+	margin: 0 25px;
+}
+
+.navbar .nav-links ul li.active a{
+	color: skyblue;
+}
+
+.nav-links ul #wf::after {
+	content: "";
+	display: block;
+	position: absolute;
+	botom: 1px;
+	width: 60px;
+	height: 1px;
+	transform: scaleX(0);
+	transform-origin: center;
+	background: skyblue;
+	transition: transform 0.3s ease 0s;
+}
+
+.nav-links ul #wa::after {
+	content: "";
+	display: block;
+	position: absolute;
+	botom: 1px;
+	width: 75px;
+	height: 1px;
+	transform: scaleX(0);
+	transform-origin: center;
+	background: skyblue;
+	transition: transform 0.3s ease 0s;
+}
+
+.nav-links ul #wd::after {
+	content: "";
+	display: block;
+	position: absolute;
+	botom: 1px;
+	width: 50px;
+	height: 1px;
+	transform: scaleX(0);
+	transform-origin: center;
+	background: skyblue;
+	transition: transform 0.3s ease 0s;
+}
+
+.nav-links #wf:hover::after, .nav-links #wa:hover::after, .nav-links #wd:hover::after {
+	transform: scaleX(1.0);
+}
+
+button {
+	font-size: 1.2em;
+	padding: 5px 10px;
+	background-color: skyblue;
+	border: none;
+	border-radius: 50px;
+	cursor: pointer;
+	transition: all 0.3s ease 0s;
+	box-shadow: 2px -2px #558ABB;
+}
+
+button:hover {
+	background-color: deepskyblue;
+}
+
+button:active {
+	background-color: deepskyblue;
+	box-shadow: 0px 0px;
+}
+
+.navbar .menu-hamburger {
+	display: none;
+	position: absolute;
+	width: 35px;
+}
+
+@media screen and (max-width: 1100px) {
+	.navbar {
+		padding: 0;
+		background-color: black;
+	}
+
+	.navbar .logo{
+		display: block;
+		position: absolute;
+		top: 25px;
+		left: 25px;
+		z-index: 1;
+	}
+
+
+	.navbar .menu-hamburger {
+		display: block;
+		position: absolute;
+		top: 25px;
+		right: 25px;
+		cursor: pointer;
+	}
+
+	.nav-links{
+		top: 0;
+		position: absolute;
+		background-color: rgba(14,14,14,255);
+		width: 100%;
+		height: 80vh;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		margin-top: -70vh;
+		transition: all 0.3s ease;
+	}
+
+	.hidden .nav-links {
+		top: -1000px;
+	}
+
+	.mobile-menu {
+		margin-top: 0;
+	}
+
+	.nav-links ul {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.navbar .nav-links ul li {
+	text-shadow: 1px 1px 2px gray; 
+	margin: 25px 0;
+	font-size: 1.2em;
+	}
+
+	.nav-links #wf:hover::after, .nav-links #wa:hover::after, .nav-links #wd:hover::after {
+	display: none;
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@font-face {
+    font-family: 'vantage_regularregular';
+    src: url('font/vantage/vantage-webfont.woff2') format('woff2'),
+         url('font/vantage/vantage-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+
+@font-face {
+    font-family: 'strawfordregular';
+    src: url('font/Strawford/strawford-regular-webfont.eot');
+    src: url('font/Strawford/strawford-regular-webfont.eot?#iefix') format('embedded-opentype'),
+         url('font/Strawford/strawford-regular-webfont.woff2') format('woff2'),
+         url('font/Strawford/strawford-regular-webfont.woff') format('woff'),
+         url('font/Strawford/strawford-regular-webfont.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'mortal_waveregular';
+    src: url('font/mortal wave/mortal_wave-webfont.woff2') format('woff2'),
+         url('font/mortal wave/mortal_wave-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'siegraregular';
+    src: url('font/Siegra/siegra-webfont.woff2') format('woff2'),
+         url('font/Siegra/siegra-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+
+
+@font-face {
+    font-family: 'scratchy_regularregular';
+    src: url('font/Scratchy/scratchy-webfont.woff2') format('woff2'),
+         url('font/Scratchy/scratchy-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+
+
+
+@font-face {
+    font-family: 'sultanaregular';
+    src: url('font/Sultana/sultana-webfont.woff2') format('woff2'),
+         url('sultana-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8">
+		<title>NeWave</title>
+		<link rel="stylesheet" type="text/css" href="accueil.css">
+	</head>
+	<body class="body">
+
+		<header class="b">
+			<nav class="navbar">
+					<a href="index.html" class="logo">
+						<span class="new">NeW</span><span class="wave">Wave</span>
+					</a>
+				<div class="nav-links">
+					<ul>
+						<li class="active"><a href="index.html" id="wf">Accueil</a></li>
+						<li><a href="#" id="wf">La Feve</a></li>
+						<li><a href="luther.html" id="wd">Luther</a></li>
+						<li><a href="#" id="wf">Rounha</a></li>
+						<li><a href="zamdane.html" id="wa">Zamdane</a></li>
+						<li><a href="#"><button>Connexion</button></a></li>
+					</ul>
+				</div>
+				<img src="image/menu-btn.png" class="menu-hamburger">
+			</nav>
+		</header>
+		<main>
+
+			<div class="grille">
+				<div class="grid-item"><a href="L4F.html"><img src="image/ppfeve.png"></a></div>
+				<div class="grid-item"><a href="luther.html"><img src="image/ppluth.png"></a></div>
+				<div class="grid-item"><a href="rounhaa.html"><img src="image/pprounhaa.png"></a></div>
+				<div class="grid-item"><a href="zamdane.html"><img src="image/ppzam.png"></a></div>
+			</div>
+		</main>
+
+		<script>
+        const menuHamburger = document.querySelector(".menu-hamburger")
+        const navLinks = document.querySelector(".nav-links")
+ 
+        menuHamburger.addEventListener('click',()=>{
+        navLinks.classList.toggle('mobile-menu')
+        })
+		</script>
+
+	</body>
+</html>

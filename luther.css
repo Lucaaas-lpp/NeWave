@@ -1,0 +1,824 @@
+ *{
+	margin: 0;
+	padding: 0;
+	text-decoration: none;
+	list-style: none;
+}
+
+body::-webkit-scrollbar {
+  width: 12px; 
+}
+
+body::-webkit-scrollbar-track {
+  background: rgba(14,14,14,255); 
+}
+
+body::-webkit-scrollbar-thumb {
+  background-color: ghostwhite; 
+  border-radius: 10px; 
+  border: 3px solid #101823; 
+}
+
+body {
+	overflow-x: hidden;
+	background-image: url('image/paper.png');
+}
+
+.navbar, button {
+	font-family: 'strawfordregular';
+}
+
+
+.navbar {
+	z-index: 1;
+	position: fixed;
+	padding: 25px;
+	margin-right: 0;
+	margin-left: 0;	
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	width: 100vw;
+	box-sizing: border-box;
+	background-color: rgba(15,15,15,255);
+}
+
+.hidden {
+	top: -80px;
+	transition: all ease 0.5s;
+  	transition-delay: 0.2s;
+
+}
+
+.navbar a {
+	font-size: 1.1em;
+	color: rgba(253,253,253,255);
+}
+
+.navbar .logo {
+	font-size: 2em;
+	font-family: 'siegraregular';
+	cursor: pointer;
+
+}
+
+.new {
+	position: relative;
+	left: 13px;
+	bottom: 7px;
+}
+
+.wave {
+	color: skyblue;
+	position: relative;
+	right: 13px;
+	top: 7px;
+}
+
+.navbar .logo:hover {
+	text-shadow: 5px 5px #558ABB;
+	transition: all 0.3s ease 0s;
+}
+
+.navbar .nav-links ul {
+	display: flex;
+	align-items: center;
+}
+
+.navbar .nav-links ul li {
+	text-shadow: 1px 1px 2px gray; 
+	margin: 0 25px;
+}
+
+.navbar .nav-links ul li.active a{
+	color: skyblue;
+}
+
+.nav-links ul #wf::after {
+	content: "";
+	display: block;
+	position: absolute;
+	botom: 1px;
+	width: 60px;
+	height: 1px;
+	transform: scaleX(0);
+	transform-origin: center;
+	background: skyblue;
+	transition: transform 0.3s ease 0s;
+}
+
+.nav-links ul #wa::after {
+	content: "";
+	display: block;
+	position: absolute;
+	botom: 1px;
+	width: 75px;
+	height: 1px;
+	transform: scaleX(0);
+	transform-origin: center;
+	background: skyblue;
+	transition: transform 0.3s ease 0s;
+}
+
+.nav-links ul #wd::after {
+	content: "";
+	display: block;
+	position: absolute;
+	botom: 1px;
+	width: 50px;
+	height: 1px;
+	transform: scaleX(0);
+	transform-origin: center;
+	background: skyblue;
+	transition: transform 0.3s ease 0s;
+}
+
+.nav-links #wf:hover::after, .nav-links #wa:hover::after, .nav-links #wd:hover::after {
+	transform: scaleX(1.0);
+}
+
+button {
+	font-size: 1.2em;
+	padding: 5px 10px;
+	background-color: skyblue;
+	border: none;
+	border-radius: 50px;
+	cursor: pointer;
+	transition: all 0.3s ease 0s;
+	box-shadow: 2px -2px #558ABB;
+}
+
+button:hover {
+	background-color: deepskyblue;
+}
+
+button:active {
+	background-color: deepskyblue;
+	box-shadow: 0px 0px;
+}
+
+.navbar .menu-hamburger {
+	display: none;
+	position: absolute;
+	width: 35px;
+}
+
+@media screen and (max-width: 1100px) {
+	.navbar {
+		padding: 0;
+		background-color: black;
+	}
+
+	.navbar .logo{
+		display: block;
+		position: absolute;
+		top: 25px;
+		left: 25px;
+		z-index: 1;
+	}
+
+
+	.navbar .menu-hamburger {
+		display: block;
+		position: absolute;
+		top: 25px;
+		right: 25px;
+		cursor: pointer;
+	}
+
+	.nav-links{
+		top: 0;
+		position: absolute;
+		background-color: rgba(14,14,14,255);
+		width: 100%;
+		height: 80vh;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		margin-top: -70vh;
+		transition: all 0.3s ease;
+	}
+
+	.hidden .nav-links {
+		top: -1000px;
+	}
+
+	.mobile-menu {
+		margin-top: 0;
+	}
+
+	.nav-links ul {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.navbar .nav-links ul li {
+	text-shadow: 1px 1px 2px gray; 
+	margin: 25px 0;
+	font-size: 1.2em;
+	}
+
+	.nav-links #wf:hover::after, .nav-links #wa:hover::after, .nav-links #wd:hover::after {
+	display: none;
+	}
+}
+
+#container1 {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+	height: 1100px;
+	width: 1000px;
+}
+
+#container3 {
+	position: relative;
+	bottom: 200px;
+	left: 37%;
+	height: 290px;
+	width: 100px;
+	margin-bottom: -300px;
+}
+
+#container4{
+	position: relative;
+	bottom: 330px;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-around;
+	width: 100%;
+}
+
+#container5 {
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	padding-top: 140px;
+	width: 700px;
+}
+
+#garcon {
+	position: sticky;
+	top: 300px;
+	max-width: 1000px;
+	max-height: auto;
+	margin-bottom: 72px;
+}
+
+#sign {
+	position: sticky;
+	margin-left: 520px;
+	margin-top: -50px;
+	top: 435px;
+}
+
+#prod {
+	position: sticky;
+	top: 600px;
+}
+
+@media screen and (max-width: 1000px) {
+	#container1 {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+	height: 1100px;
+	width: 500px;
+	}
+
+	#garcon {
+		max-width: 500px;
+		display: block;
+		margin-left: auto;
+		margin-right: auto;
+		margin-bottom: 33px;
+	}
+
+	#sign {
+	max-width: 200px;
+	margin-left: 270px;
+	top: 370px;
+	}
+
+	#container3 {
+		bottom: 600px;
+		height: 710px;
+		margin-bottom: -800px;
+	}
+
+	#prod {
+		max-width: 150px;
+		top: 500px;
+	}
+}
+
+#ardoise {
+	z-index: -2;
+	position: relative;
+	background-repeat: repeat-x;
+	width: 100%;
+	height: 900px;
+	top: 500px;
+}
+
+#ardoisee {
+	display: none;
+}
+
+.luther {
+	width: 700px;
+	max-height: 900px;
+}
+
+.LUTH h1 {
+	position: relative;
+	bottom: 310px;
+	left: 10px;
+	color: white;
+	font-family: mortal_waveregular;
+	font-size: 8em;
+	text-shadow: 5px 5px 12px black;
+
+}
+
+.underline {
+	width: 250px;
+}
+
+.bot {
+	width: 100px;
+}
+
+#biotitle {
+	font-size: 3em;
+	font-family: 'strawfordregular';
+	color: rgb(244,244,243);
+}
+
+#bio {
+	font-size: 1.8em;
+	font-family: 'strawfordregular';
+	color: rgb(244,244,243);
+}
+
+#bio a:hover {
+	color: skyblue;
+}
+
+#bio a {
+	color: rgb(244,244,243);
+}
+
+@media screen and (max-width: 1465px) {
+	#ardoise {
+		display: none;
+	}
+
+	#ardoisee {
+		height: 1700px;
+		max-width: 1200px;
+		margin-top: 400px;
+		display: block;
+		margin-left: auto;
+		margin-right: auto;
+	}
+
+	#container4{
+	position: relative;
+	bottom: 1600px;
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+	margin-bottom: -1000px;
+	}
+
+	#container5 {
+		display: block;
+		margin-left: auto;
+		margin-right: auto;
+		padding-top: -600px;
+	}
+
+	#biotitle {
+		text-align: center;
+	}
+
+	.underline {
+		display: block;
+		margin-left: auto;
+		margin-right: auto;
+	}
+
+	.bot {
+		display: block;
+		margin-left: auto;
+		margin-right: auto;
+	}
+
+	.LUTH {
+		display: block;
+		margin-left: auto;
+		margin-right: auto;
+	}
+
+	.LUTH h1 {
+	position: relative;
+	margin-left: -10px;
+	margin-top: 80px;
+	font-size: 6em;
+	}
+
+	.luther {
+		max-width: 500px;
+	}
+
+}
+
+.container6 {
+	position: relative;
+	bottom: 450px;
+}
+
+.labeltitle {
+	margin-left: 25%;
+	font-size: 3.5em;
+	font-family: 'strawfordregular';
+}
+
+.underline0 {
+	display: block;
+	margin-left: 22%;
+	width: 250px;
+}
+
+.sublime {
+	position: relative;
+	display: block;
+	bottom: 680px;
+	margin-left: 70%;
+	width: 400px;
+	border-radius: 2%;
+	box-shadow: 1px 1px 2px gray;
+	transition: 0.5s ease-in-out;
+}
+
+.sublime:hover {
+	border-radius: 100%;
+}
+
+.labeltxt {
+	position: relative;
+	top: 130px;
+	margin-left: 7%;
+	font-family: strawfordregular;
+	font-size: 2.5em;
+	text-shadow: 1px 1px 2px gray;
+}
+
+#Discographie {
+	position: relative;
+	bottom: 100px;
+}
+
+@media screen and (max-width: 1600px) {
+
+	.labeltitle {
+		margin-left: 0;
+		text-align: center;
+	}
+
+	.underline0 {
+		display: block;
+		margin-right: auto;
+		margin-left: auto;
+	}
+
+	.labeltxt {
+	text-align: center;
+	margin-left: 0;
+	font-family: strawfordregular;
+	font-size: 2.5em;
+	}
+
+	.sublime{
+		display: block;
+		margin-right: auto;
+		margin-left: auto;
+		margin-top: 450px;
+	}
+
+	#Discographie {
+		position: relative;
+		bottom: 100px;
+	}
+
+}
+
+#container7 {
+	position: relative;
+	bottom: 370px;
+}
+
+.discotitle {
+	text-align: center;
+	font-size: 3em;
+	font-family: 'strawfordregular';
+
+}
+
+.underline1 {
+	display: block;
+	margin-right: auto;
+	margin-left: auto;
+	width: 250px;
+}
+
+.grille {
+	position: relative;
+	bottom: 300px;
+	max-width: 1200px;
+	width: 80%;
+	height: auto;
+	margin: 30px auto;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, 500px);
+	justify-content: center;
+	grid-gap: 100px;
+	padding: 100px;
+	background-image: url('image/ardoise.png');
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: 1320px;
+	
+}
+
+.grid-item {
+	width: 500px;
+	height: 500px;
+	box-shadow: 5px 5px 12px black;
+}
+
+.grid-item:hover {
+	cursor: pointer;
+}
+
+.grid-item:hover .cd{
+	position: relative;
+	bottom: 700px;
+}
+
+.album{
+	width: 500px;
+	
+}
+
+.cd {
+	position: relative;
+	bottom: 528px;
+	right: 25px;
+	width: 550px;
+	z-index: -1; 
+	transition: 0.5s ease-in-out;
+}
+
+.cd:hover{
+	-webkit-animation: spin 1.5s linear infinite;
+ 	-moz-animation: spin 1.5s linear infinite;
+ 	animation: spin 1.5s linear infinite;
+}
+
+@-moz-keyframes spin {
+  100% { -moz-transform: rotate(-360deg); }
+}
+@-webkit-keyframes spin {
+  100% { -webkit-transform: rotate(-360deg); }
+}
+@keyframes spin {
+  100% { -webkit-transform: rotate(-360deg); transform: rotate(-360deg); }
+}
+
+.grid-item h1 {
+	position: relative;
+	color: white;
+	font-family: mortal_waveregular;
+	font-size: 7em;
+	text-shadow: 2px 2px 12px black;
+	bottom: 650px;
+	right: 40px;
+	z-index: 1;
+	opacity: 0;
+	transition: 0.2s ease-in-out;
+}
+
+.grid-item:hover h1{
+	opacity: 1;
+}
+
+@media screen and (max-width: 1387px) {
+	.grille {
+		background-image: url('image/ardoise1.png');
+		background-size: 1300px 2500px;
+		background-repeat: no-repeat;
+	}
+}
+
+.container8 {
+	position: relative;
+	bottom: 330px;
+}
+
+.analysetitle {
+	margin-left: 23.5%;
+	font-size: 3.5em;
+	font-family: 'strawfordregular';
+}
+
+.underline2 {
+	display: block;
+	margin-left: 22%;
+	width: 250px;
+}
+
+.analysetxt {
+	position: relative;
+	top: 130px;
+	margin-left: 7%;
+	font-family: strawfordregular;
+	font-size: 2em;
+	text-shadow: 1px 1px 2px gray;
+}
+
+.vid_analyse {
+	position: relative;
+	display: block;
+	bottom: 530px;
+	margin-left: 57%;
+	background-image: url('image/luthplan.png');
+	background-repeat: no-repeat;
+	background-size: 400px;
+	background-position: 110%;
+}
+
+.nuance {
+	opacity: 0;
+	position: relative;
+	bottom: 300px;
+	text-align: center;
+	font-family: mortal_waveregular;
+	font-size: 10em;
+	text-shadow: 2px 2px 6px gray;
+	transition: 0.5s ease-in-out;
+}
+
+.nuance:active {
+	color: white;
+	transition: 0.5s ease-in-out;
+	cursor: pointer;
+}
+
+.nuance:hover {
+	opacity: 1;
+	transition: 0.5s ease-in-out;
+	cursor: pointer;
+}
+
+@media screen and (max-width: 1743px) {
+
+	.analysetitle {
+		margin-left: 0;
+		text-align: center;
+	}
+
+	.underline2 {
+		display: block;
+		margin-right: auto;
+		margin-left: auto;
+	}
+
+	.analysetxt {
+	text-align: center;
+	margin-left: 0;
+	font-family: strawfordregular;
+	font-size: 2em;
+	}
+
+	.vid_analyse{
+		text-align: center;
+		margin-left: 0;
+		margin-top: 450px;
+		background-position: 70% ;
+	}
+
+}
+
+footer {
+	width: 100%;
+	background-color: rgba(15,15,15,255);
+	color: whitesmoke;
+}
+
+.foot{
+	width: 100%;
+	max-height: 700px;
+}
+
+.footitle {
+	text-align: center;
+	font-size: 4em;
+	font-family: siegraregular;
+}
+
+footer .New {
+	position: relative;
+	left: 25px;
+	bottom: 15px;
+}
+
+footer .Wave {
+	position: relative;
+	color: skyblue;
+	right: 25px;
+	top: 15px;
+}
+
+.hand {
+	width: 200px;
+	display: block;
+	margin-right: auto;
+	margin-left: auto;
+}
+
+.txt1 {
+	text-align: center;
+	position: relative;
+	font-family: siegraregular;
+	font-size: 2em;
+}
+
+.txt2 {
+	text-align: center;
+	position: relative;
+	left: 60px;
+	font-family: strawfordregular;
+	font-size: 1.2em;
+}
+
+.copy {
+	border-top: 1px solid;
+	margin-right: 30px;
+	margin-left: 30px;
+	padding-top: 10px;
+	padding-left: 20px;
+	padding-bottom: 15px;
+}
+
+.content {
+	position: relative;
+	bottom: 60px;
+}
+
+.content_under {
+	position: relative;
+	bottom: 120px;
+}
+
+@font-face {
+    font-family: 'vantage_regularregular';
+    src: url('font/vantage/vantage-webfont.woff2') format('woff2'),
+         url('font/vantage/vantage-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+
+@font-face {
+    font-family: 'strawfordregular';
+    src: url('font/Strawford/strawford-regular-webfont.eot');
+    src: url('font/Strawford/strawford-regular-webfont.eot?#iefix') format('embedded-opentype'),
+         url('font/Strawford/strawford-regular-webfont.woff2') format('woff2'),
+         url('font/Strawford/strawford-regular-webfont.woff') format('woff'),
+         url('font/Strawford/strawford-regular-webfont.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'mortal_waveregular';
+    src: url('font/mortal wave/mortal_wave-webfont.woff2') format('woff2'),
+         url('font/mortal wave/mortal_wave-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'siegraregular';
+    src: url('font/Siegra/siegra-webfont.woff2') format('woff2'),
+         url('font/Siegra/siegra-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}

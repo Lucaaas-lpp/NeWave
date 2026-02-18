@@ -1,0 +1,299 @@
+* {
+	margin: 0;
+	padding: 0;
+	text-decoration: none;
+	list-style: none;
+}
+
+body::-webkit-scrollbar {
+  width: 12px; 
+}
+
+body::-webkit-scrollbar-track {
+  background: rgba(14,14,14,255); 
+}
+
+body::-webkit-scrollbar-thumb {
+  background-color: ghostwhite; 
+  border-radius: 10px; 
+  border: 3px solid #101823; 
+}
+
+body {
+	overflow-x: hidden;
+	overflow-y: hidden;
+	background-color: rgba(14,14,14,255);
+}
+
+.navbar, button {
+	font-family: 'strawfordregular';
+}
+
+header {
+	background-image: url("image/public-concert.jpg");
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+	height: 100vh;
+	width: 100vw;
+}
+
+.navbar {
+	z-index: 1;
+	position: fixed;
+	padding: 25px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.navbar:hover {
+	background-color: rgba(14,14,14,255);
+	transition: all 0.3s ease 0s;
+}
+
+.navbar a {
+	font-size: 1.1em;
+	color: rgba(253,253,253,255);
+}
+
+.navbar .logo {
+	font-size: 2em;
+	font-family: 'siegraregular';
+	cursor: pointer;
+
+}
+
+.new {
+	position: relative;
+	left: 13px;
+	bottom: 7px;
+}
+
+.wave {
+	color: skyblue;
+	position: relative;
+	right: 13px;
+	top: 7px;
+}
+
+.navbar .logo:hover {
+	text-shadow: 5px 5px #558ABB;
+	transition: all 0.3s ease 0s;
+}
+
+.navbar .nav-links ul {
+	display: flex;
+	align-items: center;
+}
+
+.navbar .nav-links ul li {
+	text-shadow: 1px 1px 2px gray; 
+	margin: 0 25px;
+}
+
+.navbar .nav-links ul li.active a{
+	color: skyblue;
+}
+
+.nav-links ul #wf::after {
+	content: "";
+	display: block;
+	position: absolute;
+	botom: 1px;
+	width: 60px;
+	height: 1px;
+	transform: scaleX(0);
+	transform-origin: center;
+	background: skyblue;
+	transition: transform 0.3s ease 0s;
+}
+
+.nav-links ul #wa::after {
+	content: "";
+	display: block;
+	position: absolute;
+	botom: 1px;
+	width: 75px;
+	height: 1px;
+	transform: scaleX(0);
+	transform-origin: center;
+	background: skyblue;
+	transition: transform 0.3s ease 0s;
+}
+
+.nav-links ul #wd::after {
+	content: "";
+	display: block;
+	position: absolute;
+	botom: 1px;
+	width: 50px;
+	height: 1px;
+	transform: scaleX(0);
+	transform-origin: center;
+	background: skyblue;
+	transition: transform 0.3s ease 0s;
+}
+
+.nav-links #wf:hover::after, .nav-links #wa:hover::after, .nav-links #wd:hover::after {
+	transform: scaleX(1.0);
+}
+
+button {
+	font-size: 1.2em;
+	padding: 5px 10px;
+	background-color: skyblue;
+	border: none;
+	border-radius: 50px;
+	cursor: pointer;
+	transition: all 0.3s ease 0s;
+	box-shadow: 2px -2px #558ABB;
+}
+
+button:hover {
+	background-color: deepskyblue;
+}
+
+button:active {
+	background-color: deepskyblue;
+	box-shadow: 0px 0px;
+}
+
+.navbar .menu-hamburger {
+	display: none;
+	position: absolute;
+	width: 35px;
+}
+
+@media screen and (max-width: 1100px) {
+	.navbar {
+		padding: 0;
+	}
+
+	.navbar .logo{
+		display: block;
+		position: absolute;
+		top: 25px;
+		left: 25px;
+		z-index: 1;
+	}
+
+	.navbar .menu-hamburger {
+		display: block;
+		position: absolute;
+		top: 25px;
+		right: 25px;
+		cursor: pointer;
+	}
+
+	.nav-links{
+		top: 0;
+		position: absolute;
+		background-color: rgba(14,14,14,255);
+		width: 100%;
+		height: 80vh;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		margin-top: -200%;
+		transition: all 0.5s ease;
+	}
+
+	.mobile-menu {
+		margin-top: 0;
+	}
+
+	.nav-links ul {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.navbar .nav-links ul li {
+	text-shadow: 1px 1px 2px gray; 
+	margin: 25px 0;
+	font-size: 1.2em;
+	}
+
+	.nav-links #wf:hover::after, .nav-links #wa:hover::after, .nav-links #wd:hover::after {
+	display: none;
+	}
+}
+
+
+.grille {
+	margin-top: -30px;
+	margin-bottom: px;
+	max-width: 1200px;
+	width: 80%;
+	height: auto;
+	margin-left: auto;
+	margin-right: auto;
+	border: 1px solid #333;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, 300px);
+	justify-content: center;
+	background: rgba(14,14,14,255);
+	box-shadow: 2px 2px 6px black;
+	border-radius: 30px;
+	transition: 0.5s ease-in-out;
+}
+
+.grille:hover {
+	margin-top: -270px;
+}
+
+.grid-item img{
+	display: block;
+	margin: 30px auto;
+	border-radius: 100px;
+	width: 200px;
+	box-shadow: 4px 4px 12px black;
+	transition: 1s ease-in-out;
+}
+
+.grid-item img:hover {
+	transform: rotateY(-360deg);
+}
+
+
+@font-face {
+    font-family: 'vantage_regularregular';
+    src: url('font/vantage/vantage-webfont.woff2') format('woff2'),
+         url('font/vantage/vantage-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'strawfordregular';
+    src: url('font/Strawford/strawford-regular-webfont.eot');
+    src: url('font/Strawford/strawford-regular-webfont.eot?#iefix') format('embedded-opentype'),
+         url('font/Strawford/strawford-regular-webfont.woff2') format('woff2'),
+         url('font/Strawford/strawford-regular-webfont.woff') format('woff'),
+         url('font/Strawford/strawford-regular-webfont.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'mortal_waveregular';
+    src: url('font/mortal wave/mortal_wave-webfont.woff2') format('woff2'),
+         url('font/mortal wave/mortal_wave-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'siegraregular';
+    src: url('font/Siegra/siegra-webfont.woff2') format('woff2'),
+         url('font/Siegra/siegra-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
